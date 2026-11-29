@@ -1,16 +1,52 @@
-## Hi there 👋
+### Hey there! 👋
 
-<!--
-**joaopedr00000/joaopedr00000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Brazilian developer from **CangaçoDev** 🌵, where we build small projects and custom software solutions for businesses.
 
-Here are some ideas to get you started:
+Outside of commercial work, I'm a passionate **PS Vita enthusiast**. I dedicate my spare time to developing, improving, and maintaining free and open-source homebrew applications to keep the Vita scene alive for as long as possible — including projects like **[ThePurpleChat](https://github.com/joaopedr00000/ThePurpleChat)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💜 Support My Work
+
+All of my PS Vita homebrew projects are **100% free and open source**, with no subscriptions, paywalls, or mandatory payments.
+
+However, if you enjoy my applications and would like to support development, maintenance, and future improvements, any voluntary contribution — no matter the amount — is greatly appreciated!
+
+#### Crypto Wallets
+
+**Bitcoin (BTC)**
+`1GPHLCmuGoYdi3afvkXzd9TzCm9nt7koaj`
+
+**Ethereum (ETH — Ethereum Network)**
+`0xCDc7B187fC04b9bF0A23B9624675a185DC558EaF`
+
+**Monero (XMR)**
+`42dHCPNyAi36rTZQvdTPgoLKhDzMLggQDfeaWyn951D1bBP1GkY5NkJf56VLWQwCyybrUF2H5PVgPAcCKPMrvYrx5e1srjm`
+
+**Tether (USDT — Ethereum / ERC-20)**
+`0xCDc7B187fC04b9bF0A23B9624675a185DC558EaF`
+
+*Please double-check the wallet address and network before sending any cryptocurrency. Donations are entirely voluntary.*
+
+---
+
+### 🛠️ Development Interests
+
+- PS Vita homebrew
+- Open-source software
+- Legacy hardware preservation
+- Performance optimization
+- Security and privacy
+- Software development
+
+---
+
+### 📫 Connect & Feedback
+
+Found a bug or have a suggestion for one of my applications? Feel free to open an **Issue** in the project's repository.
+
+Contributions, feedback, testing, and suggestions are always welcome!
+
+**Long live the PS Vita! 🎮**
+
+*Keeping old hardware alive through new possibilities.*
