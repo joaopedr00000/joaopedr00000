@@ -8,9 +8,15 @@ Outside of commercial work, I'm a passionate **PS Vita enthusiast**. I dedicate 
 
 ### 💜 Support My Work
 
-All of my PS Vita homebrew projects are **100% free and open source**, with no subscriptions, paywalls, or mandatory payments.
+All of my PS Vita homebrew projects are **100% free and open source**, with no mandatory subscriptions, paywalls, or payments.
 
 However, if you enjoy my applications and would like to support development, maintenance, and future improvements, any voluntary contribution — no matter the amount — is greatly appreciated!
+
+#### Support on Ko-fi
+
+[![Support my PS Vita projects on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20PS%20Vita%20development-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/joaopedr00000)
+
+One-time donations and optional monthly memberships support my PS Vita development. From Vita Guardian onward, members can request ports and improvements with priority consideration according to their tier. Requests are subject to technical feasibility and available development time; completion is not guaranteed. All apps and updates remain free for everyone.
 
 #### Crypto Wallets
 
