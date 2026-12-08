@@ -53,7 +53,7 @@ Beyond the Vita, I also develop projects such as [Orbital Pulse](https://github.
 
 My PS Vita homebrew projects are free to download and use, with source code available under their respective licenses. There are no mandatory donations, paid app updates or supporter-only releases. Some third-party services may require their own accounts or subscriptions.
 
-My **monthly Ko-fi goal is $300 USD**, approximately one Brazilian minimum wage, to help fund technical studies, research, server hosting, development infrastructure, hardware testing, new ports, improvements and the time I dedicate to these projects.
+Voluntary contributions help fund technical studies, research, server hosting, development infrastructure, hardware testing, new ports, improvements and the time I dedicate to these projects.
 
 [![Support my PS Vita projects on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20PS%20Vita%20development-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/joaopedr00000)
 
