@@ -24,6 +24,23 @@ A community fork of Plus-Vita, with redesigned interfaces, streaming improvement
 
 An experimental reusable software-decoding library extracted from VitaPlus and built around FFmpeg. The associated research reached **59.987 FPS at 1280×720** in a short, unpaced decode-and-presentation benchmark. This is an experimental result, not a guarantee of sustained 720p60 streaming or hardware scanout.
 
+## 🚀 Upcoming projects and experimental ports
+
+I'm expanding my PS Vita work beyond streaming and communication into classic games, simulation and software preservation. These projects are in different stages of development, from real-hardware testing to early technical research.
+
+| Project | What I'm working on |
+| --- | --- |
+| [NerfArena Vita Edition](https://github.com/joaopedr00000/NerfArena-VitaEdition) | Native port of Nerf Arena Blast (1999). Already running on real Vita hardware at 960 × 544 with near-stable **30 FPS** during gameplay and experimental benchmarks approaching **50 FPS**. Multicore scheduling, GPU-assisted rendering and engine-level optimizations. |
+| [Celestia Vita](https://github.com/joaopedr00000/CelestiaVita) | Bringing the real-time 3D universe simulator to the Vita, with handheld controls, a native interface, astronomical catalogs and work on rendering performance and add-on support. |
+| [Enemy Territory: Legacy Vita](https://github.com/joaopedr00000/EnemyTerritoryVita) | An experimental port of ET: Legacy, with work on native rendering, controller and mouse input, memory management and multiplayer compatibility. |
+| [ScarFacePSVITA](https://github.com/joaopedr00000/ScarFacePSVITA) | Early native-port research for Scarface: The World Is Yours (2006), exploring Xbox recompilation and ARMv7 adaptation. Not yet playable. |
+| [Teeny Titans Vita](https://github.com/joaopedr00000/TeenyTitansVita) | Experimental game-preservation and recompilation research based on TheTeenyRecomp, targeting the Vita's ARM hardware. |
+| [YSFLIGHT Vita Edition](https://github.com/joaopedr00000/YSFLIGHT-VitaEdition) | Flight simulator port in development, exploring native graphics, flight controls and performance on the handheld. |
+| [Rock N' Roll Racing Vita Edition](https://github.com/joaopedr00000/RockNRollRacing-VitaEdition) | Experimental adaptation of the classic SNES racing game through native recompilation, with plans for enhanced visuals, smoother gameplay and audio support while preserving its original racing mechanics. |
+| [VitaShell](https://github.com/joaopedr00000/VitaShell) | Improvements to the original VitaShell experience, including localization and package installation, alongside experimental performance-monitoring work. |
+
+Experimental benchmark figures are not guaranteed sustained frame rates. Projects without verified playable builds are research efforts, not release announcements. No fixed release dates are promised.
+
 ## 🕹️ More PS Vita projects
 
 | Project | Focus |
@@ -35,7 +52,7 @@ An experimental reusable software-decoding library extracted from VitaPlus and b
 | [VitaSpot-nosponsor](https://github.com/joaopedr00000/VitaSpot-nosponsor) | Homebrew Spotify client fork, music playback and usability. |
 | [VitaStation2](https://github.com/joaopedr00000/Ps-vita-ps2-emu) | Experimental PS2 emulation and ARM performance research based on Play!; full-speed commercial games are not expected at this stage. |
 | [VitaRed](https://github.com/joaopedr00000/VitaRed) | Native community reader; currently an offline development preview. |
-| [MyShell PS4theme / VitaOrbis research](https://github.com/joaopedr00000/MyShell-PS4theme) | PS4-inspired interface customization and launcher experiments. |
+| [VitaOrbis](https://github.com/joaopedr00000/MyShell-PS4theme) | Native PS4-inspired launcher with a local game catalog, animated interface, multilingual support and optional boot/return plugin. |
 
 Beyond the Vita, I also develop projects such as [Orbital Pulse](https://github.com/joaopedr00000/orbital-pulse-android), a native Android reflex game.
 
@@ -46,7 +63,9 @@ Beyond the Vita, I also develop projects such as [Orbital Pulse](https://github.
 - Native applications in C, C++ and Rust
 - Memory, CPU, GPU and network optimization
 - Multimedia, voice communication and experimental background services
-- Emulation, compatibility testing, security and privacy
+- Native game ports, static recompilation, emulation and compatibility testing
+- Dynamic CPU Workload, ARM NEON, GPU-assisted rendering and adaptive resource caching
+- Security and privacy
 - Legacy hardware preservation and open-source collaboration
 
 ## 💜 Support my work
